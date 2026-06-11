@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>24/7 Channels (HD) | STREAMTP</title>
+<link rel="icon" type="image/png" href="/iptv/stp.png">
+<style>
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;margin:0;padding-top:60px;background-color:#1e1e2f;color:#ffffff;}
+.header{background-color:#1c1c28;color:#ffffff;position:fixed;top:0;left:0;width:100%;height:60px;box-shadow:0 4px 10px rgba(0,0,0,0.4);z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:0 30px;box-sizing:border-box;}
+.header .logo{font-size:1.8em;font-weight:700;letter-spacing:1px;margin:0;}
+.header nav{display:flex;gap:10px;align-items:center;}
+.header .nav-btn{background-color:#00bcd4;color:#121212;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:bold;transition:background-color .3s;}
+.header .nav-btn:hover{background-color:#0097a7;}
+.container{width:90%;max-width:8100px;margin:20px auto;padding:20px;background-color:#2b2b3c;border-radius:8px;box-shadow:0 0 15px rgba(0,0,0,.3);}
+h1{text-align:center;margin-bottom:30px;color:#ffffff;}
+ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;justify-content:space-between;}
+li{width:48%;margin-bottom:20px;border-radius:8px;overflow:hidden;box-shadow:0 0 10px rgba(0,0,0,.2);background-color:#3a3a4a;}
+.channel-events{border:2px solid #ff5757;background-color:#4a3a4a;box-shadow:0 0 15px rgba(255,87,87,.4);}
+.channel-reseller{border:2px solid #00bcd4;background-color:#3a4a4a;box-shadow:0 0 15px rgba(0,188,212,.4);}
+.channel-info{background-color:#000000;color:#ffffff;padding:10px;position:relative;}
+.channel-info h2{margin:0;font-size:20px;text-align:center;}
+.channel-status{position:absolute;right:10px;top:10px;font-size:14px;display:flex;align-items:center;}
+.status-circle{width:12px;height:12px;border-radius:50%;display:inline-block;margin-right:5px;}
+.status-active{background-color:#00ff00;}
+.status-inactive{background-color:#ff0000;}
+@keyframes blink{0%{opacity:1;}50%{opacity:0;}100%{opacity:1;}}
+.channel-details{padding:10px;text-align:center;}
+.channel-details p{margin:5px 0;color:#dddddd;}
+.channel-buttons{text-align:center;}
+.channel-buttons a{display:inline-block;padding:8px 20px;margin-right:10px;background-color:#ff3201;color:#ffffff;text-decoration:none;border-radius:5px;transition:background-color .3s;}
+.channel-buttons a:hover{background-color:#0056b3;}
+.premium-button{display:inline-block;background-color:#ff3201;color:#ffffff;padding:10px 20px;font-size:16px;font-weight:bold;border-radius:8px;text-decoration:none;box-shadow:0 0 10px rgba(255,50,1,.7);transition:all .3s ease-in-out;margin-bottom:20px;}
+.premium-button:hover{background-color:#0024fc;box-shadow:0 0 15px rgba(0,36,252,.7);}
+h1{margin-bottom:10px;color:#ffffff;}
+li{width:48%;margin-bottom:20px;border-radius:8px;overflow:hidden;box-shadow:0 0 10px rgba(0,0,0,.2);background-color:#3a3a4a;}
+.update-text{color:#20fcb3;text-align:center;margin-top:20px;font-weight:bold;}
+.update-text4{color:#00ff60;text-align:center;margin-top:20px;font-weight:bold;text-transform:uppercase;letter-spacing:2px;text-shadow:0 0 2px #000,0 0 4px #000,0 0 6px #000,0 0 8px #000;}
+.update-text4.neon-border{position:relative;padding:12px 20px;border-radius:14px;isolation:isolate;}
+.update-text4.neon-border::before{content:"";position:absolute;inset:-3px;border-radius:inherit;background:linear-gradient(90deg,#ff0055,#ffaa00,#22ddff,#a200ff,#ff0055);background-size:300% 100%;filter:blur(8px);z-index:-1;animation:gradientShift 6s linear infinite;}
+@keyframes hueRotate{to{filter:hue-rotate(360deg);}}
+@keyframes glowPulse{from{text-shadow:0 0 6px rgba(255,255,255,.9),0 0 14px rgba(255,255,255,.7),0 0 28px rgba(0,255,255,.6),0 0 42px rgba(0,255,255,.4);}to{text-shadow:0 0 10px rgba(255,255,255,1),0 0 20px rgba(255,255,255,.9);}}
+.nuevo-badge{position:absolute;left:0px;top:10px;background-color:#5601ff;color:white;padding:4px 8px;font-size:12px;font-weight:bold;border-radius:0 4px 4px 0;animation:blinkBadge 1s infinite;z-index:10;}
+@keyframes blinkBadge{0%,100%{opacity:1;}50%{opacity:.5;}}
+.channel-info{position:relative;}
+#header-logo-img {
+            
+            height: 90px; 
+            width: auto; 
+            display: block; 
+        }
+        .header .logo {
+            font-size: unset; 
+            font-weight: unset;
+            letter-spacing: unset;
+            margin: 0;
+            text-decoration: none;
+        }
+</style>
+</head>
+<body>
+<script type="text/javascript">
+    aclib.runAutoTag({
+        zoneId: 'ruq8foojdq',
+    });
+</script>
+
+<div class="header">
+    <a href="/" class="logo"> 
+        <img src="stp.png" alt="Logo StreamTP" id="header-logo-img">
+    </a>
+    <nav> 
+       <!-- <a href="iptv" class="nav-btn">IPTV</a> -->
+        <a href="eventos.html" class="nav-btn">Eventos</a>
+    </nav>
+</div>
+<div class="container">
+<h1>24/7 Channels (HD)</h1>
+<p class="update-text4">NUEVO DOMINIO: STREAMTP-ABC.NET</p>
+<p class="update-text">global1.php (Reproducción Manual) | global2.php (Reproducción Automática)</p>
+<ul id="channel-list">
+</ul>
+</div>
+<p class="update-text4">∞</p>
+<script>
+async function fetchStatus() {
+    try {
+        const uniqueId = crypto.randomUUID();
+        const response = await fetch(`/status.json?id=${uniqueId}`);
+        const statusData = await response.json();
+
+        const channels = {
+            'ESPN 1': 'https://streamtp-abc.net/global1.php?stream=espn',
+            'ESPN 2': 'https://streamtp-abc.net/global1.php?stream=espn2',
+            'ESPN 3': 'https://streamtp-abc.net/global1.php?stream=espn3',
+            'ESPN 4': 'https://streamtp-abc.net/global1.php?stream=espn4',
+            'ESPN 5': 'https://streamtp-abc.net/global1.php?stream=espn5',
+            'ESPN 6': 'https://streamtp-abc.net/global1.php?stream=espn6',
+            'ESPN 7': 'https://streamtp-abc.net/global1.php?stream=espn7',
+            'Win Sports +': 'https://streamtp-abc.net/global1.php?stream=winplus',
+            'Win Sports + (Op2)': 'https://streamtp-abc.net/global1.php?stream=winplus2',
+            'Win Sports': 'https://streamtp-abc.net/global1.php?stream=winsports',
+            'Fox Sports 1 (Argentina)': 'https://streamtp-abc.net/global1.php?stream=fox1ar',
+            'Fox Sports 2 (Argentina)': 'https://streamtp-abc.net/global1.php?stream=fox2ar',
+            'Fox Sports 3 (Argentina)': 'https://streamtp-abc.net/global1.php?stream=fox3ar',
+            'Dsports': 'https://streamtp-abc.net/global1.php?stream=dsports',
+            'Dsports 2': 'https://streamtp-abc.net/global1.php?stream=dsports2',
+            'Dsports +': 'https://streamtp-abc.net/global1.php?stream=dsportsplus',
+            'TNT Sports Chile': 'https://streamtp-abc.net/global1.php?stream=tntsportschile',
+            'TNT Sports Argentina': 'https://streamtp-abc.net/global1.php?stream=tntsports',
+            'ESPN Premium Argentina': 'https://streamtp-abc.net/global1.php?stream=espnpremium',
+            'TyC Sports': 'https://streamtp-abc.net/global1.php?stream=tycsports',
+            'Telefe': 'https://streamtp-abc.net/global1.php?stream=telefe',
+            'TV Pública': 'https://streamtp-abc.net/global1.php?stream=tv_publica',
+            'Liga 1 MAX': 'https://streamtp-abc.net/global1.php?stream=liga1max',
+            'ESPN Deportes USA': 'https://streamtp-abc.net/global1.php?stream=espndeportes',
+            'TUDN USA': 'https://streamtp-abc.net/global1.php?stream=tudn_usa',
+            'Fox Sports 1 USA': 'https://streamtp-abc.net/global1.php?stream=fox_1_usa',
+            'Fox Sports 2 USA': 'https://streamtp-abc.net/global1.php?stream=fox_2_usa',
+            'Universo USA': 'https://streamtp-abc.net/global1.php?stream=universo_usa',
+            'Univisíon USA': 'https://streamtp-abc.net/global1.php?stream=univision_usa',
+            'Fox Deportes USA': 'https://streamtp-abc.net/global1.php?stream=fox_deportes_usa',
+            'Azteca 7 MX': 'https://streamtp-abc.net/global1.php?stream=azteca7',
+            'Fox Sports 1 MX': 'https://streamtp-abc.net/global1.php?stream=foxsportsmx',
+            'Fox Sports 2 MX': 'https://streamtp-abc.net/global1.php?stream=foxsports2mx',
+            'Fox Sports 3 MX': 'https://streamtp-abc.net/global1.php?stream=foxsports3mx',
+            'Fox Sports Premium': 'https://streamtp10.com/global1.php?stream=foxsportspremium',
+            'ESPN MX': 'https://streamtp-abc.net/global1.php?stream=espnmx',
+            'ESPN 2 MX': 'https://streamtp-abc.net/global1.php?stream=espn2mx',
+            'ESPN 3 MX': 'https://streamtp-abc.net/global1.php?stream=espn3mx',
+            'TNT 1 GB': 'https://streamtp-abc.net/global1.php?stream=tnt_1_gb',
+            'TNT 2 GB': 'https://streamtp-abc.net/global1.php?stream=tnt_2_gb',
+            'TNT 3 GB': 'https://streamtp-abc.net/global1.php?stream=tnt_3_gb',
+            'TNT 4 GB': 'https://streamtp-abc.net/global1.php?stream=tnt_4_gb',
+            'Sport TV 1 BR': 'https://streamtp-abc.net/global1.php?stream=sporttvbr1',
+            'Sport TV 2 BR': 'https://streamtp-abc.net/global1.php?stream=sporttvbr2',
+            'Sport TV 3 BR': 'https://streamtp-abc.net/global1.php?stream=sporttvbr3',
+            'Premiere 1 BR': 'https://streamtp-abc.net/global1.php?stream=premiere1',
+            'Premiere 2 BR': 'https://streamtp-abc.net/global1.php?stream=premiere2',
+            'Premiere 3 BR': 'https://streamtp-abc.net/global1.php?stream=premiere3',
+            'ESPN 1 NL': 'https://streamtp-abc.net/global1.php?stream=espn_nl1',
+            'ESPN 2 NL': 'https://streamtp-abc.net/global1.php?stream=espn_nl2',
+            'ESPN 3 NL': 'https://streamtp-abc.net/global1.php?stream=espn_nl3',
+            'Fox ONE MX': 'https://streamtp-abc.net/global1.php?stream=foxone',
+            'Fox MX': 'https://streamtp-abc.net/global1.php?stream=fox',
+            'USA Network': 'https://streamtp-abc.net/global1.php?stream=usa_network',
+            'TyC Sports Internacional': 'https://streamtp-abc.net/global1.php?stream=tycinternacional',
+            'Canal 5 MX': 'https://streamtp-abc.net/global1.php?stream=canal5mx',
+            'TUDN MX': 'https://streamtp-abc.net/global1.php?stream=tudnmx',
+            'FUTV (Eventos)': 'https://streamtp-abc.net/global1.php?stream=futv',
+            'LaLiga Hypermotion': 'https://streamtp-abc.net/global1.php?stream=laligahypermotion',
+            'Tigo Sports Paraguay (Eventos)': 'https://streamtp-abc.net/global1.php?stream=tigosportsparaguay',
+        };
+
+        const channelList = document.getElementById('channel-list');
+        channelList.innerHTML = '';
+
+        const specialChannelEvents = {
+            title: 'Eventos',
+            url: 'https://streamtp-abc.net/eventos.html',
+            status: 'Activo'
+        };
+        const eventsListItem = document.createElement('li');
+        eventsListItem.className = 'channel-events';
+        eventsListItem.innerHTML = `<div class="channel-info"><h2>${specialChannelEvents.title}</h2><div class="channel-status"><span class="status-circle status-active"></span>Activo</div></div><div class="channel-details"></div><div class="channel-buttons"><a href="${specialChannelEvents.url}" target="_blank">Abrir Agenda</a></div>`;
+        channelList.appendChild(eventsListItem);
+
+        //const specialChannelReseller = {
+           //  title: '.',
+           //  url: 'https://streamtp10.com/iptv',
+            // status: 'Activo'
+       //  };
+        // const resellerListItem = document.createElement('li');
+        // resellerListItem.className = 'channel-reseller';
+        // resellerListItem.innerHTML = `<div class="channel-info"><h2>${specialChannelReseller.title}</h2><div class="channel-status"><span class="status-circle status-active"></span>Activo</div></div><div class="channel-details"></div><div class="channel-buttons"><a href="${specialChannelReseller.url}" target="_blank">IPTV Revendedor</a></div>`;
+       //  channelList.appendChild(resellerListItem);
+
+        Object.keys(channels).forEach(channelTitle => {
+            const channelUrl = channels[channelTitle];
+            let channelId;
+
+            try {
+                const url = new URL(channelUrl);
+                channelId = url.searchParams.get('stream');
+            } catch (error) {
+                return;
+            }
+
+            if (!channelId) {
+                return;
+            }
+
+            const channelStatus = statusData.find(item => item.Canal.toLowerCase() === channelId.toLowerCase());
+            const statusClass = channelStatus && channelStatus.Estado === 'Activo' ? 'status-active' : 'status-inactive';
+            const statusText = channelStatus && channelStatus.Estado === 'Activo' ? 'Activo' : 'Inactivo';
+            const listItem = document.createElement('li');
+            const titleLower = channelTitle.toLowerCase();
+            let nuevoBadge = '';
+
+            if (titleLower.includes('gran hermano')) {
+                nuevoBadge = `<div class="nuevo-badge">¡Nuevo!</div>`;
+            }
+
+            listItem.innerHTML = `<div class="channel-info">${nuevoBadge}<h2>${channelTitle}</h2><div class="channel-status"><span class="status-circle ${statusClass}"></span>${statusText}</div></div><div class="channel-details"></div><div class="channel-buttons"><a href="${channelUrl}" target="_blank">Link</a></div>`;
+            channelList.appendChild(listItem);
+        });
+
+    } catch (error) {
+    }
+}
+
+fetchStatus();
+setInterval(fetchStatus, 50000);
+</script>
+
+</body>
+</html>

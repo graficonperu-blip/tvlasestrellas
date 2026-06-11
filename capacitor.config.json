@@ -1,0 +1,8 @@
+{
+  "appId": "com.tvlasestrellas.app",
+  "appName": "TV Las Estrellas",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

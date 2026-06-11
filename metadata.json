@@ -1,0 +1,6 @@
+{
+  "name": "TVCON",
+  "description": "Plataforma de TV en vivo con acceso a canales internacionales en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TV LAS ESTRELLAS</string>
+    <string name="title_activity_main">TV LAS ESTRELLAS</string>
+    <string name="package_name">com.tvcon.app</string>
+    <string name="custom_url_scheme">com.tvcon.app</string>
+</resources>
